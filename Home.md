@@ -1,3 +1,5 @@
+El servidor se encargará de ejecutar todo el funcionamiento, siendo esta la lógica del juego, la lista de usuarios conectados, y los usuarios se limitarán a recibir datos y a enviar simples inputs.
+
 ```mermaid
 sequenceDiagram
 ClienteA->>Servidor: login_request { username, password }
